@@ -11,7 +11,7 @@ From schematic to silicon to the cloud: reliable, resource-efficient embedded sy
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=alkonosst&style=for-the-badge&color=00599C)
-[![GitHub followers](https://img.shields.io/github/followers/alkonosst?style=for-the-badge&color=00599C&logo=github)](https://github.com/alkonosst)
+[![GitHub followers](https://img.shields.io/github/followers/alkonosst?style=for-the-badge&color=00599C&logo=github&cacheSeconds=86400)](https://github.com/alkonosst)
 
 </div>
 
