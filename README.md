@@ -221,7 +221,7 @@ shared across both the Controller and the Remote Control. Co-led on-site operato
 
 ## 📦 Open Source Libraries
 
-A curated ecosystem of embedded C++ libraries (most are **header-only** and **zero-heap policy**).
+A curated ecosystem of embedded C++ libraries (most are **header-only** and have **zero-heap policy**).
 
 ### 🧠 Firmware Architecture & RTOS
 
@@ -233,12 +233,12 @@ A curated ecosystem of embedded C++ libraries (most are **header-only** and **ze
 
 ### 📡 Communication & Serialization
 
-| Library                                                         | Description                                                                                                         | Stars                                                                                                                            |
-| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| **[BytePack](https://github.com/alkonosst/BytePack)**           | Type-safe binary serialization for MCUs: quantized floats, compile-time size budgets, zero heap. Header-only C++17. | [![Stars](https://img.shields.io/github/stars/alkonosst/BytePack?style=social)](https://github.com/alkonosst/BytePack)           |
-| **[ByteFrame](https://github.com/alkonosst/ByteFrame)**         | COBS + CRC framing for any byte stream, with link statistics. Header-only C++11. Pairs with BytePack.               | [![Stars](https://img.shields.io/github/stars/alkonosst/ByteFrame?style=social)](https://github.com/alkonosst/ByteFrame)         |
-| **[LoRa-E22T](https://github.com/alkonosst/LoRa-E22T)**         | Driver for EByte E22-series LoRa modules (SX1262 / SX1268).                                                         | [![Stars](https://img.shields.io/github/stars/alkonosst/LoRa-E22T?style=social)](https://github.com/alkonosst/LoRa-E22T)         |
-| **[SIM7600Module](https://github.com/alkonosst/SIM7600Module)** | Driver to control SIM7600 4G LTE modules.                                                                           | [![Stars](https://img.shields.io/github/stars/alkonosst/SIM7600Module?style=social)](https://github.com/alkonosst/SIM7600Module) |
+| Library                                                         | Description                                                                                                                            | Stars                                                                                                                            |
+| --------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| **[BytePack](https://github.com/alkonosst/BytePack)**           | Type-safe binary serialization for embedded and native C++: quantized floats, compile-time size budgets, zero heap. Header-only C++17. | [![Stars](https://img.shields.io/github/stars/alkonosst/BytePack?style=social)](https://github.com/alkonosst/BytePack)           |
+| **[ByteFrame](https://github.com/alkonosst/ByteFrame)**         | COBS + CRC framing for any byte stream, with link statistics. Header-only C++11. Pairs with BytePack.                                  | [![Stars](https://img.shields.io/github/stars/alkonosst/ByteFrame?style=social)](https://github.com/alkonosst/ByteFrame)         |
+| **[LoRa-E22T](https://github.com/alkonosst/LoRa-E22T)**         | Driver for EByte E22-series LoRa modules (SX1262 / SX1268).                                                                            | [![Stars](https://img.shields.io/github/stars/alkonosst/LoRa-E22T?style=social)](https://github.com/alkonosst/LoRa-E22T)         |
+| **[SIM7600Module](https://github.com/alkonosst/SIM7600Module)** | Driver to control SIM7600 4G LTE modules.                                                                                              | [![Stars](https://img.shields.io/github/stars/alkonosst/SIM7600Module?style=social)](https://github.com/alkonosst/SIM7600Module) |
 
 > 💡 `BytePack` (type-safe binary serialization) and `ByteFrame` (COBS + CRC framing) are designed to work together as a complete data-link layer for MCUs.
 
